@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1f1d1d;
+  color: #000000;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: linear-gradient(90deg, #000000, #474749);
+  color: rgb(255, 255, 255);
+  padding: 2.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(4, 221, 250, 0.226);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.3rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+main {
+  flex-grow: 1;
+  max-width: 900px;
+  margin: 2rem auto 4rem;
+  padding: 0 1rem;
+  width: 100%;
+}
+
+section {
+  background: rgb(177, 223, 231);
+  margin-bottom: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgb(0, 0, 0);
+  padding: 2rem 2.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+section:hover {
+  box-shadow: 0 8px 25px rgb(0, 247, 255);
+}
+
+h2 {
+  color: #000000;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #0b5b8a;
+  padding-bottom: 0.3rem;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+}
+
+.image-wrapper {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.image-wrapper img {
+  max-width: 100%;
+  max-height: 450px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgb(0, 0, 0);
+  transition: transform 0.3s ease;
+  margin: 1.5rem 0;
+  object-fit: contain;
+}
+
+.image-wrapper img:hover {
+  transform: scale(1.05);
+}
+
+ul.compare-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.compare-list li {
+  background: #0b5b8a;
+  border-left: 5px solid #3abfc9;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgb(0, 0, 0);
+  transition: background-color 0.3s ease;
+}
+
+ul.compare-list li:hover {
+  background-color: #1f3030;
+}
+
+.video-wrapper {
+  max-width: 800px;
+  margin: 1.5rem auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.video-wrapper iframe {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+footer {
+  background: #2d61ee;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 1.2rem 1rem;
+  font-size: 0.95rem;
+  box-shadow: 0 -3px 8px rgb(35, 88, 233);
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section {
+    padding: 1.5rem 1.5rem;
+  }
+
+  p,
+  ul.compare-list li {
+    font-size: 1rem;
+  }
+}

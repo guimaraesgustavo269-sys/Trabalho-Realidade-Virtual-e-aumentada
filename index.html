@@ -4,154 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Realidade Virtual e Aumentada</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #1f1d1d;
-      color: #000000;
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      background: linear-gradient(90deg, #000000, #474749);
-      color: rgb(255, 255, 255);
-      padding: 2.5rem 1rem;
-      text-align: center;
-      box-shadow: 0 3px 8px rgba(4, 221, 250, 0.226);
-    }
-
-    header h1 {
-      font-size: 2.8rem;
-      margin-bottom: 0.3rem;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-    }
-
-    main {
-      flex-grow: 1;
-      max-width: 900px;
-      margin: 2rem auto 4rem;
-      padding: 0 1rem;
-      width: 100%;
-    }
-
-    section {
-      background: rgb(177, 223, 231);
-      margin-bottom: 2.5rem;
-      border-radius: 12px;
-      box-shadow: 0 5px 15px rgb(0, 0, 0);
-      padding: 2rem 2.5rem;
-      transition: box-shadow 0.3s ease;
-    }
-
-    section:hover {
-      box-shadow: 0 8px 25px rgb(0, 247, 255);
-    }
-
-    h2 {
-      color: #000000;
-      margin-bottom: 1rem;
-      border-bottom: 3px solid #0b5b8a;
-      padding-bottom: 0.3rem;
-    }
-
-    p {
-      font-size: 1.1rem;
-      margin-bottom: 1.2rem;
-    }
-
-    .image-wrapper {
-      text-align: center;
-      margin: 1.5rem 0;
-    }
-
-    .image-wrapper img {
-      max-width: 100%;
-      max-height: 450px;
-      border-radius: 12px;
-      box-shadow: 0 6px 18px rgb(0, 0, 0);
-      transition: transform 0.3s ease;
-      margin: 1.5rem 0; 
-      object-fit: contain;
-    }
-
-    .image-wrapper img:hover {
-      transform: scale(1.05);
-    }
-
-    ul.compare-list {
-      list-style: none;
-      padding-left: 0;
-    }
-
-    ul.compare-list li {
-      background: #0b5b8a;
-      border-left: 5px solid #3abfc9;
-      padding: 1rem 1.5rem;
-      margin-bottom: 1rem;
-      border-radius: 6px;
-      font-weight: 600;
-      color: #ffffff;
-      box-shadow: 0 2px 6px rgb(0, 0, 0);
-      transition: background-color 0.3s ease;
-    }
-
-    ul.compare-list li:hover {
-      background-color: #1f3030;
-    }
-
-    .video-wrapper {
-      max-width: 800px;
-      margin: 1.5rem auto;
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
-    }
-
-    .video-wrapper video {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    footer {
-      background: #ff0000;
-      color: rgb(255, 0, 0);
-      text-align: center;
-      padding: 1.2rem 1rem;
-      font-size: 0.95rem;
-      box-shadow: 0 -3px 8px rgb(250, 4, 4);
-      position: relative;
-      bottom: 0;
-      width: 100%;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 2rem;
-      }
-      section {
-        padding: 1.5rem 1.5rem;
-      }
-      p, ul.compare-list li {
-        font-size: 1rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <header>
     <h1>Realidade Virtual e Realidade Aumentada</h1>
@@ -199,66 +54,77 @@
 
     <section>
       <h2>💼 Exemplos de Aplicações da Realidade Virtual e Aumentada nas Empresas</h2>
+
       <p><strong>🏥 1. Johnson & Johnson (Saúde):</strong></p>
       <ul class="compare-list">
-        <li>A Johnson & Johnson desenvolveu uma plataforma de Realidade Virtual para treinar cirurgiões em procedimentos complexos. Usando óculos VR, os médicos podem praticar técnicas cirúrgicas em um ambiente 3D realista, sem riscos ao paciente. O treinamento mostrou um aumento significativo na precisão e na confiança dos profissionais.</li>
-        <p><strong>🛒 2. IKEA (Varejo):</strong></p>
-        <li>A rede de móveis IKEA criou o aplicativo IKEA Place, que usa Realidade Aumentada para permitir que os clientes visualizem móveis em suas casas antes de comprar. Basta apontar a câmera do celular para o espaço e o aplicativo exibe o móvel em tamanho real, no local desejado. Isso ajudou a reduzir dúvidas e devoluções de produtos.</li>
-         <p><strong>🏗️ 3. Gafisa (Construção Civil - Brasil):</strong></p>
-        <li>A construtora Gafisa passou a usar Realidade Virtual para apresentar apartamentos decorados virtuais a clientes, mesmo antes das obras começarem. Com um óculos VR, o cliente pode caminhar virtualmente pelo imóvel e ter a experiência de estar dentro do ambiente pronto. Isso facilita a decisão de compra ainda na planta.</li>
-         <p><strong>🚗 4. BMW e Audi (Automobilístico):</strong></p>
-        <li>Fabricantes como BMW e Audi utilizam RV para projetar e testar novos modelos de carros em ambientes digitais. Isso permite identificar falhas de design antes da fabricação física, economizando tempo e custos. Também usam RA em concessionárias para que clientes explorem detalhes do carro com tablets e óculos.</li>
+        <li>A Johnson & Johnson desenvolveu uma plataforma de Realidade Virtual para treinar cirurgiões.</li>
 
+        <p><strong>🛒 2. IKEA (Varejo):</strong></p>
+        <li>A rede de móveis IKEA criou o aplicativo IKEA Place com RA.</li>
+
+        <p><strong>🏗️ 3. Gafisa (Construção Civil - Brasil):</strong></p>
+        <li>A Gafisa usa RV para apresentar apartamentos decorados virtuais.</li>
+
+        <p><strong>🚗 4. BMW e Audi (Automobilístico):</strong></p>
+        <li>Fabricantes usam RV e RA para projetar carros e mostrar detalhes a clientes.</li>
       </ul>
+
       <p><strong>🧑‍🏫 5. Accenture (Consultoria e Treinamento):</strong></p>
       <ul class="compare-list">
-        <li>A Accenture, uma das maiores empresas de consultoria do mundo, desenvolveu programas de onboarding de novos funcionários com Realidade Virtual. Os colaboradores vivenciam uma simulação interativa sobre os valores e funcionamento da empresa, o que torna o treinamento mais envolvente e eficiente.</li>
-         <p><strong>🛠️ 6. Boeing (Aeronáutica):</strong></p>
-        <li>A Boeing aplica Realidade Aumentada na montagem de aviões. Os técnicos usam óculos inteligentes que projetam instruções passo a passo diretamente sobre as peças reais, reduzindo erros e acelerando o processo. A empresa relatou um aumento de 25% na produtividade com o uso da tecnologia.</li>
-         <p><strong>📦 7. DHL (Logística):</strong></p>
-        <li>A empresa de logística DHL implementou óculos com RA em seus centros de distribuição. Os funcionários recebem instruções visuais sobre onde localizar e armazenar produtos no armazém. Isso melhorou a precisão e reduziu o tempo de separação de pedidos.</li>
-         <p><strong>👷 8. Petrobras (Indústria - Brasil):</strong></p>
-        <li>A Petrobras usa RV para simular operações em plataformas de petróleo, treinar equipes e preparar trabalhadores para situações de emergência. Essas simulações ajudam a reduzir riscos em ambientes perigosos e garantir a segurança dos funcionários.</li>
+        <li>Usa RV no onboarding de funcionários.</li>
+
+        <p><strong>🛠️ 6. Boeing (Aeronáutica):</strong></p>
+        <li>A Boeing usa RA na montagem de aviões.</li>
+
+        <p><strong>📦 7. DHL (Logística):</strong></p>
+        <li>Usa RA para indicar locais de armazenamento.</li>
+
+        <p><strong>👷 8. Petrobras (Indústria - Brasil):</strong></p>
+        <li>Usa RV para simular operações em plataformas.</li>
       </ul>
     </section>
+
     <section>
       <h2>Principais Aplicações</h2>
       <p><strong>Realidade Virtual (RV):</strong></p>
       <ul class="compare-list">
-        <li>Jogos imersivos e experiências de entretenimento.</li>
-        <li>Treinamentos simulados para pilotos, médicos e militares.</li>
-        <li>Simulações educacionais para facilitar o aprendizado.</li>
-        <li>Turismo virtual, permitindo explorar lugares sem sair de casa.</li>
+        <li>Jogos imersivos.</li>
+        <li>Treinamentos simulados.</li>
+        <li>Simulações educacionais.</li>
+        <li>Turismo virtual.</li>
       </ul>
+
       <p><strong>Realidade Aumentada (RA):</strong></p>
       <ul class="compare-list">
-        <li>Aplicativos de navegação que mostram rotas sobre o ambiente real.</li>
-        <li>Filtros e efeitos em redes sociais e câmeras.</li>
-        <li>Visualização de produtos em 3D para comércio eletrônico.</li>
-        <li>Assistência remota e manutenção industrial com instruções sobrepostas.</li>
+        <li>Navegação com rotas sobrepostas.</li>
+        <li>Filtros de redes sociais.</li>
+        <li>Visualização 3D de produtos.</li>
+        <li>Assistência remota industrial.</li>
       </ul>
     </section>
 
     <section>
       <h2>Vantagens e Desafios</h2>
+
       <p><strong>Vantagens:</strong></p>
       <ul class="compare-list">
-        <li>Permitem experiências imersivas e envolventes.</li>
-        <li>Facilitam treinamentos práticos sem riscos reais.</li>
-        <li>Potencializam o aprendizado e o engajamento.</li>
-        <li>Podem ser usadas para marketing e venda de produtos inovadores.</li>
+        <li>Experiências imersivas.</li>
+        <li>Treinamentos seguros.</li>
+        <li>Engajamento elevado.</li>
+        <li>Uso inovador no marketing.</li>
       </ul>
+
       <p><strong>Desafios:</strong></p>
       <ul class="compare-list">
-        <li>Equipamentos podem ser caros e não acessíveis a todos.</li>
-        <li>Alguns usuários podem sentir desconforto ou enjoo (em RV).</li>
-        <li>Necessidade de maior desenvolvimento para melhor integração com o mundo real (em RA).</li>
-        <li>Questões de privacidade e segurança dos dados coletados.</li>
+        <li>Equipamentos caros.</li>
+        <li>Possíveis enjoos.</li>
+        <li>Necessidade de mais integração (RA).</li>
+        <li>Questões de privacidade.</li>
       </ul>
     </section>
 
     <section>
-      <h2>O Futuro da Realidade Virtual e Aumentada</h2>
+       <h2>O Futuro da Realidade Virtual e Aumentada</h2>
       <p>
         O futuro dessas tecnologias promete ser ainda mais revolucionário. Espera-se avanços significativos em equipamentos mais leves e acessíveis, além de melhorias em resolução, latência e interação natural.
       </p>
@@ -280,16 +146,17 @@
       </ul>
     </section>
 
+    <div class="video-wrapper">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/mbNqkTKRQfo?si=XnZfBoJHQjudew5R"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
 
-   <div class="video-wrapper">
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/mbNqkTKRQfo?si=XnZfBoJHQjudew5R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
-  </iframe>
-</div>
-
-
+  </main>
 
   <footer>
-    <p>© 2025 Realidade Virtual e Aumentada. Todos os direitos reservados.</p>
+    <p>© 2025 Realidade Virtual e Aumentada. Todos os direitos reservados Gustavo Luiz.</p>
   </footer>
 </body>
 </html>
